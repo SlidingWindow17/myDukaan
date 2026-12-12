@@ -1,0 +1,10 @@
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: mydukaan
+      MYSQL_USER: mydukaan
+      MYSQL_PASSWORD: dev_password_only
+      MYSQL_ROOT_PASSWORD: dev_root_password_only
+    ports:
+      - "3307:3306"
